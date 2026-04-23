@@ -79,7 +79,6 @@ function scrollTo(anchor) {
                 scrollOffset = -50;
             }
 
-            console.log($elem.offset().top - scrollOffset, anchor, scrollSpeed, scrollOffset);
             jQuery('html,body').animate({ scrollTop: $elem.offset().top + scrollOffset }, scrollSpeed);
         }, 10);
     });
@@ -202,7 +201,6 @@ function watchGravityFormsUpload() {
     jQuery('.upload input').bind('change', function () {
         var fpath = jQuery('input[type="file"]').val();
         var filename = fpath.split('\\').pop();
-        console.log(filename);
         jQuery('.upload label').attr('data-filename', filename).attr('data-status', 'Re-upload');
         // const markup =
         //     '<div class="upload-success-message">File upload successful.</div>'
